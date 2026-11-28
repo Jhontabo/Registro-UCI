@@ -28,9 +28,9 @@ Su objetivo principal es facilitar el monitoreo y la actualización continua de 
 
 ## 📸 Capturas de pantalla
 
-| Listado de pacientes | Ingreso de paciente | Datos personales |
-|:---:|:---:|:---:|
-| ![Listado de pacientes](assets/listado%20de%20pacientes.png) | ![Ingreso de paciente](assets/ingreso%20paciente.png) | ![Datos personales](assets/Datos%20personales.png) |
+| Listado de pacientes | Ingreso de paciente |
+|:---:|:---:|
+| ![Listado de pacientes](assets/listado%20de%20pacientes.png) | ![Ingreso de paciente](assets/ingreso%20paciente.png) |
 
 ---
 
